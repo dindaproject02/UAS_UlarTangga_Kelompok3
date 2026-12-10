@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_title">Ular Tangga</string>
+    <string name="home_emoji">🪜 🎲 🐍</string>
+    <string name="home_subtitle">Siapa yang lebih dulu sampai petak 100?</string>
+    <string name="home_version">Versi 1.0</string>
+
+    <string name="info_players">2–5 Pemain</string>
+    <string name="info_dice">Kocok Dadu</string>
+    <string name="info_goal">Capai 100</string>
+
+    <string name="btn_start">Mulai Bermain 🚀</string>
+    <string name="btn_rules">Cara Bermain</string>
+    <string name="btn_exit">Keluar</string>
+    <string name="btn_close">Mengerti!</string>
+
+    <string name="rules_title">📖 Cara Bermain</string>
+    <string name="rules_body">1. Pilih 2 sampai 5 pemain, isi nama, lalu pilih pion.\n\n2. Pemain bergiliran menekan tombol Kocok Dadu.\n\n3. Pion berjalan sesuai angka dadu.\n\n4. Berhenti di kaki tangga 🪜, pion naik ke atas.\n\n5. Berhenti di kepala ular 🐍, pion turun ke bawah.\n\n6. Dapat angka 6, kamu mendapat giliran bonus.\n\n7. Harus sampai petak 100 dengan tepat. Jika dadu berlebih, pion memantul mundur sejumlah kelebihannya.\n\n8. Pemain pertama yang sampai petak 100 adalah pemenang! 🏆</string>
+</resources>

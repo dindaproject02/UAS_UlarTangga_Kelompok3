@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ink">#FF3B3355</color>
+    <color name="deep_purple">#FF4B3FB0</color>
+    <color name="coral">#FFFF7A8A</color>
+    <color name="sunny">#FFFFB347</color>
+</resources>
